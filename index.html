@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zombie FPS</title>
+
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://unpkg.com/three@0.160.1/build/three.module.js",
+      "tone": "https://cdnjs.cloudflare.com/ajax/libs/tone/14.8.49/Tone.js"
+    }
+  }
+  </script>
+
+  <link rel="stylesheet" href="style4.css">
+</head>
+
+<body>
+
+  <div id="crosshair">+</div>
+
+  <div id="hud">
+    <div>❤️ Vida: <span id="health">100</span></div>
+    <div>☠ Zombies: <span id="kills">0</span></div>
+    <div>⏱ Tiempo: <span id="timer">0:00</span></div>
+  </div>
+
+  <div id="instructions">
+    <h2>CONTROLES</h2>
+    <p>WASD - Movimiento</p>
+    <p>Mouse - Mirar</p>
+    <p>Click Izquierdo - Atacar</p>
+    <p>Shift - Correr</p>
+    <br>
+    <p>Click para iniciar</p>
+  </div>
+
+  <div id="gameOver">
+    <h1>GAME OVER</h1>
+    <p>Zombies eliminados: <span id="finalKills"></span></p>
+    <p>Tiempo sobrevivido: <span id="finalTime"></span></p>
+    <button onclick="location.reload()">REINTENTAR</button>
+  </div>
+
+  <audio id="ambientAudio" loop>
+    <source src="assets/audio/TWD.mp3" type="audio/mpeg">
+  </audio>
+
+  <canvas id="scene"></canvas>
+
+  <script type="module" src="main4.js"></script>
+
+</body>
+
+</html>
